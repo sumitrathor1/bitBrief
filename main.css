@@ -1,0 +1,54 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background-image: url('bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+}
+header{
+    margin-top: 4vh;
+}
+main{
+    margin-top: 12vh;
+}
+.logo2{
+    margin-top: 9vh;
+}
+.button1{
+    background-color: rgb(55, 244, 131); 
+    top: -41px; 
+    left: 24%; 
+    padding: 8px !important; 
+    border-radius: 20px;
+    border: none;
+    width: 100px;
+}
+.BitBrief{
+    font-family: 'Rubik Glitch';
+    font-size: 22px;
+}
+.getlink{
+    box-shadow: 4px 2px 4px 4px rgb(55, 244, 131); 
+    width: 610px; 
+    padding: 10px; 
+    border-radius: 20px; 
+    position: relative;
+}
+.copylink{
+    box-shadow: 4px 2px 4px 4px rgb(55, 244, 131); 
+    margin-top: 70px;
+    width: 660px; 
+    padding: 10px; 
+    border-radius: 20px; 
+    position: relative;
+    background-color: rgb(255, 255, 255);
+}
+.copybutton{
+    background-color: rgb(55, 244, 131); 
+    border-radius: 20px;
+    border: none;
+    width: 100%;
+}
