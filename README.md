@@ -139,7 +139,7 @@ The current interface uses a custom background, branded icons, and a neon-green 
 - Add input validation and escaping improvements if you expand the project further.
 
 ## Author
-
+ 
 Sumit Rathor
 
 ## License
